@@ -511,9 +511,7 @@ export default function Page() {
 <RealResultsSection/>
 
 <GetStartedSection/>
-
 <FaqSection/>
-
 <FooterSection/>
       </main>
     </div>
